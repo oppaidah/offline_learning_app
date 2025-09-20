@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "50319527129",
+    "project_id": "aoida-d209a",
+    "storage_bucket": "aoida-d209a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:50319527129:android:a05c7d0827fdb4c77f42c8",
+        "android_client_info": {
+          "package_name": "com.example.offline_learning_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "50319527129-m99b3fpb4ad3aoq3nfqqp987j2619fq2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDerRZ-w32TkRyIuBH8PdwOedG65Hyn-Xo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "50319527129-m99b3fpb4ad3aoq3nfqqp987j2619fq2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
